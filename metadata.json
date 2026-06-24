@@ -1,0 +1,6 @@
+{
+  "name": "Իսպաներենի Ուսուցողական Խաղ",
+  "description": "Ինտերակտիվ խաղ երկու խաղացողի համար՝ իսպաներենի անցյալ ժամանակների և հրամայական եղանակի (Imperativo) պրակտիկայի համար:",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
